@@ -1,32 +1,43 @@
 # Hi, I'm Shagun Vyas 👋
 
-CSE (AI/ML) student at [KIIT University](https://kiit.ac.in/), currently in my third year. I enjoy building things with AI - mostly around NLP, computer vision, and putting models into actual working applications.
+CSE (AI/ML) student at [KIIT University](https://kiit.ac.in/), Bhubaneswar, in my third year. I work on fine-tuning and training speech models, and on the pipelines around them.
 
 ---
 
-## What I'm working on
+## Experience
 
-Lately I've been focused on RAG systems, LLM integrations, and full-stack AI applications. I built [HealthcareAssistant](https://github.com/shagunvyas/HealthcareAssistant) - a clinical decision-support tool using Groq LLaMA 3.3, ChromaDB, LangChain, FastAPI and React.
+**ML Intern, PharynxAI**
+- Fine-tuned VoxCPM2, a TTS model, for Punjabi.
+- Prepared, cleaned and validated speech datasets.
+- Experimented with training configurations and evaluated outputs quantitatively and qualitatively.
+- Debugged CUDA errors, GPU memory limits and checkpoint failures on limited hardware.
 
-I'm still learning a lot, but I try to build projects that go beyond tutorials.
+**AI/ML Research Intern, Bharat Electronics Limited (Central Research Laboratory)**
+- Developed and validated ML models for defence applications across the full lifecycle: preprocessing, training, validation and evaluation.
+
+---
+
+## Projects
+
+**Mimo**
+An AI teammate that tracks speakers in meetings, keeps notes, and fact-checks in real time. Built with NVIDIA Nemotron, Nebius and Tavily.
 
 ---
 
 ## Skills
 
-**Languages:** Python, C++, Java  
-**Web:** HTML, CSS, JavaScript  
-**AI/ML:** LangChain, HuggingFace, ChromaDB, RAG, NLP basics  
-**Tools:** Git, VS Code, Figma
+**Languages:** Python, C++, SQL  
+**AI/ML:** Model fine-tuning, TTS, ASR (Whisper, NVIDIA Nemotron), Deep Learning, NLP, HuggingFace, TensorFlow  
+**Tools:** CUDA debugging, GPU memory optimization, Git, GitHub, Jupyter, n8n
 
 ---
 
-## Currently learning
+## Currently exploring
 
-Deep Learning, Computer Vision, and anything related to deploying AI in real-world applications.
+Computer vision, deep learning, and getting AI systems into production.
 
 ---
 
 ## Let's connect
 
-[LinkedIn](https://www.linkedin.com/in/shagun-vyas/) — always open to interesting conversations and collaborations.
+[LinkedIn](https://www.linkedin.com/in/shagun-vyas/). Always open to interesting conversations and collaborations.
