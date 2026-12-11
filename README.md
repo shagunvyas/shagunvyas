@@ -19,15 +19,19 @@ CSE (AI/ML) student at [KIIT University](https://kiit.ac.in/), Bhubaneswar, in m
 
 ## Projects
 
-**Mimo**
-An AI teammate that tracks speakers in meetings, keeps notes, and fact-checks in real time. Built with NVIDIA Nemotron, Nebius and Tavily.
+**[HealthcareAssistant](https://github.com/shagunvyas/HealthcareAssistant)**
+Clinical decision-support tool built with Groq LLaMA 3.3, ChromaDB, LangChain, FastAPI and React.
+
+**[MedSage](https://github.com/shagunvyas/MedSage)**
+[One line on what it does and the stack.]
 
 ---
 
 ## Skills
 
 **Languages:** Python, C++, SQL  
-**AI/ML:** Model fine-tuning, TTS, ASR (Whisper, NVIDIA Nemotron), Deep Learning, NLP, HuggingFace, TensorFlow  
+**AI/ML:** Model fine-tuning, TTS, ASR (Whisper, NVIDIA Nemotron)  
+**Web:** FastAPI, React  
 **Tools:** CUDA debugging, GPU memory optimization, Git, GitHub, Jupyter, n8n
 
 ---
